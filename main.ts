@@ -3,7 +3,7 @@
 // line to /output/<id>.out. Rule: strip spaces, upper-case; first two
 // chars must be A-Z (else "XX INVALID"); valid iff length 15..34,
 // /^[A-Z]{2}\d{2}[A-Z0-9]+$/ and the rearranged number is 1 mod 97.
-// The mod-97 is folded digit by digit, so no big integers are needed.
+// The mod-97 is folded digit by digit: fast, and no big integers needed.
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
